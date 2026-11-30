@@ -39,7 +39,7 @@ return {
                         vim.api.nvim_create_autocmd("ColorScheme", { callback = set_inline_diff_highlights })
 
                         local inline_diff_active = false
-                        map("n", "<leader>gi", function()
+                        map("n", "<leader>gD", function()
                                 inline_diff_active = not inline_diff_active
                                 if inline_diff_active then
                                         local base = vim.fn.system({ "git", "merge-base", "main", "HEAD" }):gsub("%s+$", "")
